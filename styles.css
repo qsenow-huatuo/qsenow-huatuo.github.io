@@ -1,17 +1,17 @@
 :root {
-  --bg: #fbf6ee;
-  --paper: #fffdf9;
-  --ink: #2a211b;
-  --muted: #6b5c50;
-  --brand: #b4532a;
-  --brand-dark: #8a3c1c;
-  --brand-soft: #f6e3d6;
+  --bg: #f4efe6;
+  --paper: #fffdf8;
+  --ink: #1f2a24;
+  --muted: #5d6b63;
+  --brand: #1f6b4a;
+  --brand-dark: #154833;
+  --brand-soft: #dceadf;
   --accent: #2f6f5e;
-  --accent-soft: #dcefe8;
-  --line: #e6d8c8;
+  --accent-soft: #e7f0ea;
+  --line: #d9d0c1;
   --mark: #ffe08a;
   --radius: 14px;
-  --shadow: 0 2px 10px rgba(90, 60, 30, 0.08);
+  --shadow: 0 2px 10px rgba(31, 42, 36, 0.08);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-top: env(safe-area-inset-top, 0px);
 }
@@ -68,7 +68,7 @@ h1 .sep { color: var(--brand); font-weight: 400; }
   z-index: 10;
   margin: 6px -14px 8px;
   padding: 8px 14px;
-  background: rgba(251, 246, 238, 0.96);
+  background: rgba(244, 239, 230, 0.96);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
   border-bottom: 1px solid transparent;
@@ -98,7 +98,7 @@ h1 .sep { color: var(--brand); font-weight: 400; }
 .search-box input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
 .clear-btn {
   border: 0;
-  background: #efe4d6;
+  background: #dceadf;
   color: var(--muted);
   width: 34px;
   height: 34px;
@@ -165,9 +165,9 @@ h1 .sep { color: var(--brand); font-weight: 400; }
   border-color: var(--brand);
   color: #fff;
 }
-.chip.active .count { color: #ffe9dc; }
+.chip.active .count { color: #cfe9da; }
 .chip.cat.active { background: var(--accent); border-color: var(--accent); }
-.chip.cat.active .count { color: #d9f2ea; }
+.chip.cat.active .count { color: #e7f0ea; }
 
 .status-row {
   display: flex;
@@ -218,7 +218,7 @@ h1 .sep { color: var(--brand); font-weight: 400; }
   font-size: 15px;
   white-space: pre-line;
   word-break: break-word;
-  color: #3b302a;
+  color: #2a3830;
 }
 .desc.collapsed {
   display: -webkit-box;
@@ -233,7 +233,7 @@ mark {
   border-radius: 3px;
   padding: 0 1px;
 }
-mark.syn { background: #fde9c8; }
+mark.syn { background: #cfe9da; }
 .card-actions {
   display: flex;
   flex-wrap: wrap;
@@ -320,7 +320,7 @@ mark.syn { background: #fde9c8; }
   left: 50%;
   bottom: calc(76px + var(--safe-bottom));
   transform: translateX(-50%) translateY(20px);
-  background: #2a211b;
+  background: #1f2a24;
   color: #fff;
   padding: 10px 16px;
   border-radius: 999px;
