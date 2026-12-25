@@ -231,9 +231,9 @@ mark {
   background: var(--mark);
   color: inherit;
   border-radius: 3px;
-  padding: 0 1px;
+  padding: 0 2px;
 }
-mark.syn { background: #cfe9da; }
+mark.syn { background: #cfe8ff; }
 .card-actions {
   display: flex;
   flex-wrap: wrap;
